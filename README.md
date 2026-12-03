@@ -3,8 +3,6 @@
 The Windows Event Log as folders in Total Commander.
 A read-only file system plugin (WFX), 32- and 64-bit.
 
-Deutsch: [LIESMICH.md](LIESMICH.md) · Русский: [README.ru.md](README.ru.md) · Українська: [README.uk.md](README.uk.md) · Dansk: [README.da.md](README.da.md)
-
 ## Why
 
 The Windows Event Viewer stores everything, but it hides the answers behind
